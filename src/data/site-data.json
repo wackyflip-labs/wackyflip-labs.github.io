@@ -73,6 +73,8 @@
   "ad_slot_banner": "",
   "ad_slot_sidebar": "",
   "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
+  "tracking_src": "https://umami.toolpings.com/script.js",
+  "tracking_website_id": "becbb7eb-8673-4a39-9c3d-f9d6e2356189",
   "similar_games": [
     {
       "slug": "mr-flip",
@@ -145,7 +147,9 @@
           "a": "Mr Flip es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI"
+      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
+      "tracking_src": "https://umami.toolpings.com/script.js",
+      "tracking_website_id": "4ce4a6de-2070-4966-9a3c-0fdbfac67692"
     },
     {
       "slug": "ragdoll-hit-stickman",
@@ -218,7 +222,9 @@
           "a": "Ragdoll Hit Stickman es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": ""
+      "google_site_verification": "",
+      "tracking_src": "",
+      "tracking_website_id": ""
     },
     {
       "slug": "ragdoll-flip",
@@ -291,7 +297,9 @@
           "a": "Ragdoll Flip es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": ""
+      "google_site_verification": "",
+      "tracking_src": "",
+      "tracking_website_id": ""
     },
     {
       "slug": "wacky-steps",
@@ -364,7 +372,9 @@
           "a": "Wacky Steps es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": ""
+      "google_site_verification": "",
+      "tracking_src": "",
+      "tracking_website_id": ""
     },
     {
       "slug": "car-chaos",
@@ -437,7 +447,9 @@
           "a": "Car Chaos es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": ""
+      "google_site_verification": "",
+      "tracking_src": "",
+      "tracking_website_id": ""
     },
     {
       "slug": "bucket-smash",
@@ -510,7 +522,9 @@
           "a": "Bucket Smash es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": ""
+      "google_site_verification": "",
+      "tracking_src": "",
+      "tracking_website_id": ""
     }
   ]
 }
