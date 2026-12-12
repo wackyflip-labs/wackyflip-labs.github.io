@@ -72,6 +72,7 @@
   "ad_client": "",
   "ad_slot_banner": "",
   "ad_slot_sidebar": "",
+  "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
   "similar_games": [
     {
       "slug": "mr-flip",
@@ -143,7 +144,8 @@
           "q": "¿Qué tipo de juego es Mr Flip?",
           "a": "Mr Flip es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI"
     },
     {
       "slug": "ragdoll-hit-stickman",
@@ -215,7 +217,8 @@
           "q": "¿Qué tipo de juego es Ragdoll Hit Stickman?",
           "a": "Ragdoll Hit Stickman es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": ""
     },
     {
       "slug": "ragdoll-flip",
@@ -287,7 +290,8 @@
           "q": "¿Qué tipo de juego es Ragdoll Flip?",
           "a": "Ragdoll Flip es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": ""
     },
     {
       "slug": "wacky-steps",
@@ -359,7 +363,8 @@
           "q": "¿Qué tipo de juego es Wacky Steps?",
           "a": "Wacky Steps es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": ""
     },
     {
       "slug": "car-chaos",
@@ -431,7 +436,8 @@
           "q": "¿Qué tipo de juego es Car Chaos?",
           "a": "Car Chaos es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": ""
     },
     {
       "slug": "bucket-smash",
@@ -503,7 +509,8 @@
           "q": "¿Qué tipo de juego es Bucket Smash?",
           "a": "Bucket Smash es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": ""
     }
   ]
 }
