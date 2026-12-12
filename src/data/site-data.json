@@ -1,0 +1,509 @@
+{
+  "slug": "wacky-flip",
+  "name": "Wacky Flip",
+  "category": "Physics & Ragdoll",
+  "traffic": 4200,
+  "primary_keyword": "wacky flip",
+  "source_url": "https://azgames.io/wacky-flip",
+  "game_embed_url": "https://game.azgame.io/wacky-flip/",
+  "thumbnail_url": "https://azgames.io/upload/imgs/wackyflip.png",
+  "site_origin": "https://wacky-flip.github.io",
+  "base_path": "/",
+  "title_en": "Wacky Flip — Play Free Online in Your Browser",
+  "description_en": "Wacky Flip is a skill-based simulator game that combines parkour, gymnastics, and ragdoll physics. Jump in, perform extreme flips and tricks, and earn your best scores.",
+  "controls_en": [
+    [
+      "Mouse / Drag",
+      "Aim, grab, or launch"
+    ],
+    [
+      "W A S D / Arrows",
+      "Balance and move"
+    ],
+    [
+      "Space",
+      "Jump / Flip / Trigger action"
+    ]
+  ],
+  "faq_en": [
+    {
+      "q": "How do I play Wacky Flip for free?",
+      "a": "Click the Play button above to launch Wacky Flip directly in your browser. No downloads, plugins, or account registration are needed."
+    },
+    {
+      "q": "Can I play Wacky Flip unblocked on school or work networks?",
+      "a": "Yes, Wacky Flip runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+    },
+    {
+      "q": "What kind of game is Wacky Flip?",
+      "a": "Wacky Flip is a Physics & Ragdoll browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+    }
+  ],
+  "title_es": "Wacky Flip — Juega Gratis Online en tu Navegador",
+  "description_es": "Juega a Wacky Flip gratis online en tu navegador. Un emocionante juego de Física y Ragdoll con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+  "controls_es": [
+    [
+      "Ratón / Arrastrar",
+      "Apuntar, agarrar o lanzar"
+    ],
+    [
+      "W A S D / Flechas",
+      "Equilibrar y moverse"
+    ],
+    [
+      "Espacio",
+      "Saltar / Voltereta / Acción"
+    ]
+  ],
+  "faq_es": [
+    {
+      "q": "¿Cómo puedo jugar a Wacky Flip gratis?",
+      "a": "Haz clic en el botón Jugar de arriba para iniciar Wacky Flip directamente en tu navegador, sin descargas ni registro."
+    },
+    {
+      "q": "¿Funciona Wacky Flip en Chromebook y dispositivos móviles?",
+      "a": "Sí, Wacky Flip funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+    },
+    {
+      "q": "¿Qué tipo de juego es Wacky Flip?",
+      "a": "Wacky Flip es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
+    }
+  ],
+  "ad_client": "",
+  "ad_slot_banner": "",
+  "ad_slot_sidebar": "",
+  "similar_games": [
+    {
+      "slug": "mr-flip",
+      "name": "Mr Flip",
+      "category": "Physics & Ragdoll",
+      "traffic": 5000,
+      "primary_keyword": "mister flip",
+      "source_url": "https://azgames.io/mr-flip",
+      "game_embed_url": "https://gamea.azgame.io/mr-flip/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/mrflip3.png",
+      "site_origin": "https://mr-flip.github.io",
+      "base_path": "/",
+      "title_en": "Mr Flip — Play Free Online in Your Browser",
+      "description_en": "Mr Flips is a ragdoll, physics-based stunt game where players become a male gymnast, launching into the air to perform daring backflips and gravity-defying stunts.",
+      "controls_en": [
+        [
+          "Mouse / Drag",
+          "Aim, grab, or launch"
+        ],
+        [
+          "W A S D / Arrows",
+          "Balance and move"
+        ],
+        [
+          "Space",
+          "Jump / Flip / Trigger action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Mr Flip for free?",
+          "a": "Click the Play button above to launch Mr Flip directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Mr Flip unblocked on school or work networks?",
+          "a": "Yes, Mr Flip runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Mr Flip?",
+          "a": "Mr Flip is a Physics & Ragdoll browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Mr Flip — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Mr Flip gratis online en tu navegador. Un emocionante juego de Física y Ragdoll con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "Ratón / Arrastrar",
+          "Apuntar, agarrar o lanzar"
+        ],
+        [
+          "W A S D / Flechas",
+          "Equilibrar y moverse"
+        ],
+        [
+          "Espacio",
+          "Saltar / Voltereta / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Mr Flip gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Mr Flip directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Mr Flip en Chromebook y dispositivos móviles?",
+          "a": "Sí, Mr Flip funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Mr Flip?",
+          "a": "Mr Flip es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    },
+    {
+      "slug": "ragdoll-hit-stickman",
+      "name": "Ragdoll Hit Stickman",
+      "category": "Physics & Ragdoll",
+      "traffic": 1900,
+      "primary_keyword": "ragdoll hit",
+      "source_url": "https://azgames.io/ragdoll-hit-stickman",
+      "game_embed_url": "https://game.azgame.io/ragdoll-hit-stickman/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/ragdollhitstickman1.png",
+      "site_origin": "https://ragdoll-hit-stickman.github.io",
+      "base_path": "/",
+      "title_en": "Ragdoll Hit Stickman — Play Free Online in Your Browser",
+      "description_en": "Ragdoll Hit Stickman is an action-packed fighting game with a variety of characters and weapons, promising intense battles. Play now to experience it!",
+      "controls_en": [
+        [
+          "Mouse / Drag",
+          "Aim, grab, or launch"
+        ],
+        [
+          "W A S D / Arrows",
+          "Balance and move"
+        ],
+        [
+          "Space",
+          "Jump / Flip / Trigger action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Ragdoll Hit Stickman for free?",
+          "a": "Click the Play button above to launch Ragdoll Hit Stickman directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Ragdoll Hit Stickman unblocked on school or work networks?",
+          "a": "Yes, Ragdoll Hit Stickman runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Ragdoll Hit Stickman?",
+          "a": "Ragdoll Hit Stickman is a Physics & Ragdoll browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Ragdoll Hit Stickman — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Ragdoll Hit Stickman gratis online en tu navegador. Un emocionante juego de Física y Ragdoll con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "Ratón / Arrastrar",
+          "Apuntar, agarrar o lanzar"
+        ],
+        [
+          "W A S D / Flechas",
+          "Equilibrar y moverse"
+        ],
+        [
+          "Espacio",
+          "Saltar / Voltereta / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Ragdoll Hit Stickman gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Ragdoll Hit Stickman directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Ragdoll Hit Stickman en Chromebook y dispositivos móviles?",
+          "a": "Sí, Ragdoll Hit Stickman funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Ragdoll Hit Stickman?",
+          "a": "Ragdoll Hit Stickman es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    },
+    {
+      "slug": "ragdoll-flip",
+      "name": "Ragdoll Flip",
+      "category": "Physics & Ragdoll",
+      "traffic": 1200,
+      "primary_keyword": "ragdoll flip",
+      "source_url": "https://azgames.io/ragdoll-flip",
+      "game_embed_url": "https://gamea.azgame.io/ragdoll-flip/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/ragdollflip1.png",
+      "site_origin": "https://ragdoll-flip.github.io",
+      "base_path": "/",
+      "title_en": "Ragdoll Flip — Play Free Online in Your Browser",
+      "description_en": "Play Ragdoll Flip, jump high, do stunning tricks, and collect as many coins as you can to unlock different cool locations and other features of the game. Try it now!",
+      "controls_en": [
+        [
+          "Mouse / Drag",
+          "Aim, grab, or launch"
+        ],
+        [
+          "W A S D / Arrows",
+          "Balance and move"
+        ],
+        [
+          "Space",
+          "Jump / Flip / Trigger action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Ragdoll Flip for free?",
+          "a": "Click the Play button above to launch Ragdoll Flip directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Ragdoll Flip unblocked on school or work networks?",
+          "a": "Yes, Ragdoll Flip runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Ragdoll Flip?",
+          "a": "Ragdoll Flip is a Physics & Ragdoll browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Ragdoll Flip — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Ragdoll Flip gratis online en tu navegador. Un emocionante juego de Física y Ragdoll con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "Ratón / Arrastrar",
+          "Apuntar, agarrar o lanzar"
+        ],
+        [
+          "W A S D / Flechas",
+          "Equilibrar y moverse"
+        ],
+        [
+          "Espacio",
+          "Saltar / Voltereta / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Ragdoll Flip gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Ragdoll Flip directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Ragdoll Flip en Chromebook y dispositivos móviles?",
+          "a": "Sí, Ragdoll Flip funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Ragdoll Flip?",
+          "a": "Ragdoll Flip es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    },
+    {
+      "slug": "wacky-steps",
+      "name": "Wacky Steps",
+      "category": "Physics & Ragdoll",
+      "traffic": 1200,
+      "primary_keyword": "wacky steps",
+      "source_url": "https://azgames.io/wacky-steps",
+      "game_embed_url": "https://gamea.azgame.io/wacky-steps/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/wackysteps.png",
+      "site_origin": "https://wacky-steps.github.io",
+      "base_path": "/",
+      "title_en": "Wacky Steps — Play Free Online in Your Browser",
+      "description_en": "Get ready to laugh out loud with every awkward step as you walk down the street! But be careful; one mistimed move and your ragdoll character will tumble spectacularly. Play Wacky Steps now on Azgames and have fun.\r\nGameplay: Walk Without Falling & Stay on Your Feet\r\nWacky",
+      "controls_en": [
+        [
+          "Mouse / Drag",
+          "Aim, grab, or launch"
+        ],
+        [
+          "W A S D / Arrows",
+          "Balance and move"
+        ],
+        [
+          "Space",
+          "Jump / Flip / Trigger action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Wacky Steps for free?",
+          "a": "Click the Play button above to launch Wacky Steps directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Wacky Steps unblocked on school or work networks?",
+          "a": "Yes, Wacky Steps runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Wacky Steps?",
+          "a": "Wacky Steps is a Physics & Ragdoll browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Wacky Steps — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Wacky Steps gratis online en tu navegador. Un emocionante juego de Física y Ragdoll con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "Ratón / Arrastrar",
+          "Apuntar, agarrar o lanzar"
+        ],
+        [
+          "W A S D / Flechas",
+          "Equilibrar y moverse"
+        ],
+        [
+          "Espacio",
+          "Saltar / Voltereta / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Wacky Steps gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Wacky Steps directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Wacky Steps en Chromebook y dispositivos móviles?",
+          "a": "Sí, Wacky Steps funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Wacky Steps?",
+          "a": "Wacky Steps es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    },
+    {
+      "slug": "car-chaos",
+      "name": "Car Chaos",
+      "category": "Physics & Ragdoll",
+      "traffic": 1100,
+      "primary_keyword": "car chaos",
+      "source_url": "https://azgames.io/car-chaos",
+      "game_embed_url": "https://gamea.azgame.io/car-chaos/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/carchaos3.png",
+      "site_origin": "https://car-chaos.github.io",
+      "base_path": "/",
+      "title_en": "Car Chaos — Play Free Online in Your Browser",
+      "description_en": "Car Chaos is a chaotic racing-battle game where you drive quirky-looking cars into arenas and try to knock out your opponents in short, fast-paced matches. Play now!",
+      "controls_en": [
+        [
+          "Mouse / Drag",
+          "Aim, grab, or launch"
+        ],
+        [
+          "W A S D / Arrows",
+          "Balance and move"
+        ],
+        [
+          "Space",
+          "Jump / Flip / Trigger action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Car Chaos for free?",
+          "a": "Click the Play button above to launch Car Chaos directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Car Chaos unblocked on school or work networks?",
+          "a": "Yes, Car Chaos runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Car Chaos?",
+          "a": "Car Chaos is a Physics & Ragdoll browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Car Chaos — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Car Chaos gratis online en tu navegador. Un emocionante juego de Física y Ragdoll con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "Ratón / Arrastrar",
+          "Apuntar, agarrar o lanzar"
+        ],
+        [
+          "W A S D / Flechas",
+          "Equilibrar y moverse"
+        ],
+        [
+          "Espacio",
+          "Saltar / Voltereta / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Car Chaos gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Car Chaos directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Car Chaos en Chromebook y dispositivos móviles?",
+          "a": "Sí, Car Chaos funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Car Chaos?",
+          "a": "Car Chaos es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    },
+    {
+      "slug": "bucket-smash",
+      "name": "Bucket Smash",
+      "category": "Physics & Ragdoll",
+      "traffic": 966,
+      "primary_keyword": "bucket smash",
+      "source_url": "https://azgames.io/bucket-smash",
+      "game_embed_url": "https://gamea.azgame.io/bucket-smash/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/bucketsmash2.png",
+      "site_origin": "https://bucket-smash.github.io",
+      "base_path": "/",
+      "title_en": "Bucket Smash — Play Free Online in Your Browser",
+      "description_en": "Get ready to control a giant saw to destroy walls brick by brick and, more importantly, turn debris into coin earnings for essential upgrades. Play Bucket Smash now!",
+      "controls_en": [
+        [
+          "Mouse / Drag",
+          "Aim, grab, or launch"
+        ],
+        [
+          "W A S D / Arrows",
+          "Balance and move"
+        ],
+        [
+          "Space",
+          "Jump / Flip / Trigger action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Bucket Smash for free?",
+          "a": "Click the Play button above to launch Bucket Smash directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Bucket Smash unblocked on school or work networks?",
+          "a": "Yes, Bucket Smash runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Bucket Smash?",
+          "a": "Bucket Smash is a Physics & Ragdoll browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Bucket Smash — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Bucket Smash gratis online en tu navegador. Un emocionante juego de Física y Ragdoll con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "Ratón / Arrastrar",
+          "Apuntar, agarrar o lanzar"
+        ],
+        [
+          "W A S D / Flechas",
+          "Equilibrar y moverse"
+        ],
+        [
+          "Espacio",
+          "Saltar / Voltereta / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Bucket Smash gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Bucket Smash directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Bucket Smash en Chromebook y dispositivos móviles?",
+          "a": "Sí, Bucket Smash funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Bucket Smash?",
+          "a": "Bucket Smash es un juego de navegador de Física y Ragdoll ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    }
+  ]
+}
